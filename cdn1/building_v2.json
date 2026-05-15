@@ -1,0 +1,97 @@
+{
+  "root": {
+    "parent": "none",
+    "resource": "root.glb",
+    "template": "T_root_minimalist.glb",
+    "ANDRESITO2": {
+      "resource": "ANDRESITO2.glb",
+      "resource_type": "door"
+    }
+  },
+  "ANDRESITO2": {
+    "parent": "root",
+    "resource": "ANDRESITO2.glb",
+    "template": "T_small_minimalist.glb",
+    "thekid": {
+      "resource": "/ANDRESITO2/thekid.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "90.12",
+      "location": "[14.804,5.236,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #0 thekid"
+    },
+    "Manuelito": {
+      "resource": "/ANDRESITO2/Manuelito.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "115.39",
+      "location": "[-14.797,-5.281,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #1 Manuelito"
+    },
+    "Estrella": {
+      "resource": "/ANDRESITO2/Estrella.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "90.00",
+      "location": "[8.021,14.841,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #2 Estrella"
+    },
+    "Hermanos": {
+      "resource": "/ANDRESITO2/Hermanos.jpeg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "90.94",
+      "location": "[-8.078,14.841,2.000]",
+      "vector": "[0.0,-1.0]",
+      "metadata": "ID #3 Hermanos"
+    },
+    "Cobarde": {
+      "resource": "/ANDRESITO2/Cobarde.jpg",
+      "resource_type": "image",
+      "width": "59.15",
+      "height": "120.00",
+      "location": "[8.021,-14.838,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #4 Cobarde"
+    },
+    "La persecusión": {
+      "resource": "/ANDRESITO2/La persecusión.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "86.95",
+      "location": "[-8.078,-14.838,2.000]",
+      "vector": "[0.0,1.0]",
+      "metadata": "ID #5 La persecusión"
+    },
+    "Mujermate": {
+      "resource": "/ANDRESITO2/Mujermate.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "90.00",
+      "location": "[14.804,-5.281,2.000]",
+      "vector": "[-1.0,0.0]",
+      "metadata": "ID #6 Mujermate"
+    },
+    "Niña": {
+      "resource": "/ANDRESITO2/Niña.jpg",
+      "resource_type": "image",
+      "width": "120.00",
+      "height": "90.00",
+      "location": "[-14.797,5.236,2.000]",
+      "vector": "[1.0,0.0]",
+      "metadata": "ID #7 Niña"
+    },
+    "root": {
+      "resource": "root.glb",
+      "resource_type": "door"
+    }
+  },
+  "Technical": {
+    "ambientLight": 0.5,
+    "pointLight": 50,
+    "show_plaques": false
+  }
+}
